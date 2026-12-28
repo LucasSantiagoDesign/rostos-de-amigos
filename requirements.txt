@@ -1,0 +1,4 @@
+numpy>=2
+UnityPy>=1.25
+Pillow>=11
+lz4>=4

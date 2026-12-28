@@ -1,0 +1,11 @@
+# Arquivos do jogo e rostos de pessoas NUNCA vao para o repositorio
+trabalho/
+rostos/
+fotos/
+RostosAmigos/*/
+*.blend
+*.blend1
+*.bin
+*.zip
+__pycache__/
+.venv/

@@ -1,0 +1,6 @@
+﻿# Quem usa qual rosto. O nome da direita é o nome da pasta do rosto.
+# "eu" é o seu próprio personagem (no jogo: botões em Personalizar personagem, ou F8). "nenhum" = rosto normal.
+eu = nenhum
+
+# Outros jogadores: escreva o nome deles na Steam, igual aparece no jogo. Exemplo (tire o # da frente):
+# Nome na Steam = Exemplo
